@@ -1,0 +1,6 @@
+{
+  "name": "رحلة كنز الأرقام",
+  "description": "لعبة مغامرات تعليمية تفاعلية للرياضيات باللغة العربية تجمع بين التشويق، خريطة المراحل، الشرح التعليمي الفوري، والمؤثرات الصوتية عبر Web Audio API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
